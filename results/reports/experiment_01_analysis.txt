@@ -1,0 +1,27 @@
+EXPERIMENT 01: RANDOM SCENARIO BASELINE
+==================================================
+Dataset: random_scenarios_100.csv
+Total scenarios: 100
+
+WEATHER DISTRIBUTION
+clear: 27
+fog: 20
+rain: 29
+snow: 24
+
+ROAD DISTRIBUTION
+highway: 28
+rural: 37
+urban: 35
+
+LIGHTING DISTRIBUTION
+day: 38
+dusk: 32
+night: 30
+
+STATISTICAL METRICS
+Average speed: 55.52 km/h
+Median speed: 52.62 km/h
+Speed standard deviation: 29.91 km/h
+Average camera noise: 0.150
+Average sensor delay: 105.70 ms
