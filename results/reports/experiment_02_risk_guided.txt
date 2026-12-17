@@ -1,0 +1,37 @@
+EXPERIMENT 02: RISK-GUIDED SCENARIO SELECTION
+=======================================================
+Candidate scenarios: 1000
+Selected scenarios: 100
+Random seed: 42
+
+RISK LEVEL DISTRIBUTION
+-----------------------------------
+LOW       :   0 scenarios (0.0%)
+MODERATE  :   0 scenarios (0.0%)
+HIGH      : 100 scenarios (100.0%)
+CRITICAL  :   0 scenarios (0.0%)
+
+STATISTICAL METRICS
+-----------------------------------
+Average risk score: 59.00
+Median risk score: 57.68
+Standard deviation: 4.73
+Maximum risk score: 74.27
+Minimum risk score: 53.10
+
+TOP 10 HIGHEST-RISK SCENARIOS
+---------------------------------------------
+SC-RISK-0001  Score: 74.27  Level: HIGH
+SC-RISK-0002  Score: 72.94  Level: HIGH
+SC-RISK-0003  Score: 72.49  Level: HIGH
+SC-RISK-0004  Score: 70.33  Level: HIGH
+SC-RISK-0005  Score: 68.81  Level: HIGH
+SC-RISK-0006  Score: 68.57  Level: HIGH
+SC-RISK-0007  Score: 68.11  Level: HIGH
+SC-RISK-0008  Score: 67.27  Level: HIGH
+SC-RISK-0009  Score: 66.46  Level: HIGH
+SC-RISK-0010  Score: 65.66  Level: HIGH
+
+=======================================================
+EXPERIMENT COMPLETED
+=======================================================
