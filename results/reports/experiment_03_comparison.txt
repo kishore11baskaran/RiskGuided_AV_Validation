@@ -1,0 +1,38 @@
+EXPERIMENT 03: COMPARATIVE EVALUATION
+============================================================
+Independent runs: 10
+Candidates per run: 1000
+Selections per method: 100
+
+COMPARATIVE PERFORMANCE
+------------------------------------------------------------
+
+METHOD: Random
+Average risk: 37.94
+Average median risk: 36.67
+Average high-risk percentage: 13.40%
+Average scenario diversity: 48.00
+Average selection time: 0.0888 ms
+Average risk evaluation time: 2.2846 ms
+Average total pipeline time: 2.3735 ms
+Average risk-score standard deviation: 10.87
+
+METHOD: Risk-Guided
+Average risk: 59.46
+Average median risk: 58.56
+Average high-risk percentage: 100.00%
+Average scenario diversity: 22.90
+Average selection time: 0.3442 ms
+Average risk evaluation time: 22.2553 ms
+Average total pipeline time: 22.5995 ms
+Average risk-score standard deviation: 4.60
+
+OVERALL COMPARISON
+------------------------------------------------------------
+Random average risk: 37.94
+Risk-guided average risk: 59.46
+Relative average risk increase: 56.72%
+
+============================================================
+EXPERIMENT 03 COMPLETED
+============================================================
