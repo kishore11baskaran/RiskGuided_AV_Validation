@@ -36,6 +36,7 @@ required_columns = [
     "high_risk_percentage",
     "diversity",
     "selection_time_ms",
+    "total_time_ms",
 ]
 
 if not all(column in df.columns for column in required_columns):
